@@ -108,3 +108,88 @@ body {
 .button-inactive {
     pointer-events: none;
 }
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.typewriter {
+    font-size: clamp(28px, 8vw, 50px);
+    max-width: min(700px, 90vw);
+}
+
+.image {
+    width: min(200px, 60vw);
+}
+
+.playlist {
+    width: min(600px, 90vw);
+    height: 400px;
+}
+
+@media (max-width: 700px) {
+    .container {
+        gap: 25px;
+        justify-content: center;
+    }
+
+    .button {
+        font-size: 24px;
+        padding: 8px 18px;
+    }
+
+    .bg-image {
+        width: 90px;
+        opacity: 0.75;
+    }
+
+    .bg-image1 {
+        top: 30px;
+        right: 20px;
+    }
+
+    .bg-image2 {
+        bottom: 30px;
+        left: 20px;
+    }
+
+    .bg-image3 {
+        bottom: 30px;
+        right: 20px;
+    }
+
+    .bg-image4 {
+        top: 30px;
+        left: 20px;
+    }
+
+    .playlist {
+        width: 90vw;
+        height: 360px;
+    }
+}
+
+@media (max-width: 450px) {
+    .bg-image {
+        width: 70px;
+    }
+
+    .typewriter {
+        font-size: 32px;
+    }
+
+    .playlist {
+        width: 95vw;
+        height: 330px;
+    }
+}
