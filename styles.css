@@ -1,0 +1,110 @@
+body {
+    background-image: url('assets/background.jpg'); /* set background */
+    background-size: cover;
+    background-position: center;
+}
+  
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+  
+.typewriter {
+    font-family: "Chewy", system-ui;
+    font-size: 50px;
+    color: black;
+
+    max-width: 700px;        /* max width before moving onto next line */
+    text-align: center;
+    line-height: 1.2;
+
+    white-space: normal;     /* allows natural wrapping */
+    overflow-wrap: break-word;
+}
+
+/* blinking cursor animation */
+.typewriter.typing::after {
+    content: "|";
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* typing animation */
+@keyframes typing {
+    from {
+      width: 0;
+    }
+    to {
+      width: var(--text-width);
+    }
+}
+
+/* establish properties of images in between button and text */
+.image {
+    width: 200px;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* properties for background images */
+.bg-image {
+    position: absolute;
+    width: 170px;
+    height: auto;
+}
+
+.bg-image1 {
+    top: 100px;
+    right: 160px;
+    transform: rotate(10deg);
+}
+
+.bg-image2 {
+    bottom: 100px;
+    left: 160px;
+    transform: rotate(-10deg);
+}
+
+.bg-image3 {
+    bottom: 100px;
+    right: 120px;
+    transform: rotate(-10deg);
+}
+
+.bg-image4 {
+    top: 100px;
+    left: 120px;
+    transform: rotate(10deg);
+}
+
+.button {
+    background-color: lightgray;
+
+    text-align: center;
+    font-family: "Chewy", system-ui;
+    font-size: 30px;
+
+    border-radius: 25px;    /* rounded edges */
+    padding: 10px 20px;
+
+    cursor: pointer;    /* changing cursor when it hovers over button */
+}
+
+/* hiding succeeding text boxes */
+.hidden {
+    display: none;
+}
+
+/* making button inactive until text finishes */
+.button-inactive {
+    pointer-events: none;
+}
